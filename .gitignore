@@ -1,0 +1,21 @@
+# Node dependencies and build output
+node_modules/
+frontend/dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Terraform generated files
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfplan
+terraform/keyplan
+terraform/sgplan
+terraform/tfplan
+
+# Local keys
+*.pem
+*.key
