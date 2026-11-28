@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "http://100.58.164.160:5000/api";
 
 function App() {
   const [apiStatus, setApiStatus] = useState("Checking...");
