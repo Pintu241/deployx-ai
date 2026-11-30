@@ -19,4 +19,7 @@ resource "aws_instance" "app" {
     volume_size = 8
     volume_type = "gp3"
   }
+  tags = {
+    Name = "Deployx-AI"
+  }
 }
